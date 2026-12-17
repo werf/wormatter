@@ -1,6 +1,6 @@
 module github.com/werf/wormatter
 
-go 1.25.14
+go 1.26.12
 
 require (
 	github.com/daixiang0/gci v0.13.7
